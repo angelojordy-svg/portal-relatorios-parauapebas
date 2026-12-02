@@ -1,7 +1,7 @@
 {
- "gerado_em": "01/12/2026 09:04",
- "pipeline": "atenção",
- "pipeline_classe": "warn",
+ "gerado_em": "02/12/2026 09:01",
+ "pipeline": "ok",
+ "pipeline_classe": "ok",
  "sites": [
   {
    "id": "dashboard",
@@ -10,16 +10,16 @@
    "url": "https://angelojordy-svg.github.io/analise-contas-pmp/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "01/12/2026 08:48"
+   "atualizado_em": "02/12/2026 08:51"
   },
   {
    "id": "painel",
    "nome": "Painel Fiscal",
    "descricao": "Série histórica, empenhos, fornecedores e PNCP.",
    "url": "https://angelojordy-svg.github.io/painel-fiscal-parauapebas/",
-   "status": "erro",
-   "classe": "bad",
-   "atualizado_em": "01/12/2026 09:01"
+   "status": "ok",
+   "classe": "ok",
+   "atualizado_em": "02/12/2026 08:58"
   },
   {
    "id": "diario",
@@ -28,7 +28,7 @@
    "url": "https://angelojordy-svg.github.io/diario-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "01/12/2026 09:03"
+   "atualizado_em": "02/12/2026 09:00"
   },
   {
    "id": "tesouraria",
@@ -37,7 +37,7 @@
    "url": "https://angelojordy-svg.github.io/tesouraria-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "01/12/2026 09:03"
+   "atualizado_em": "02/12/2026 09:01"
   },
   {
    "id": "resumo",
@@ -46,7 +46,7 @@
    "url": "https://angelojordy-svg.github.io/resumo-executivo-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "01/12/2026 09:04"
+   "atualizado_em": "02/12/2026 09:01"
   },
   {
    "id": "emendas",
@@ -55,7 +55,7 @@
    "url": "https://angelojordy-svg.github.io/emendas-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "01/12/2026 09:04"
+   "atualizado_em": "02/12/2026 09:01"
   },
   {
    "id": "ppa_ods",
