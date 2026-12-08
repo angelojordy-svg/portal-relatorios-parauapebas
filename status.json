@@ -1,5 +1,5 @@
 {
- "gerado_em": "07/12/2026 09:26",
+ "gerado_em": "08/12/2026 09:19",
  "pipeline": "atenção",
  "pipeline_classe": "warn",
  "sites": [
@@ -10,7 +10,7 @@
    "url": "https://angelojordy-svg.github.io/analise-contas-pmp/",
    "status": "erro",
    "classe": "bad",
-   "atualizado_em": "07/12/2026 09:14"
+   "atualizado_em": "08/12/2026 09:04"
   },
   {
    "id": "painel",
@@ -19,7 +19,7 @@
    "url": "https://angelojordy-svg.github.io/painel-fiscal-parauapebas/",
    "status": "erro",
    "classe": "bad",
-   "atualizado_em": "07/12/2026 09:22"
+   "atualizado_em": "08/12/2026 09:13"
   },
   {
    "id": "diario",
@@ -28,7 +28,7 @@
    "url": "https://angelojordy-svg.github.io/diario-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "07/12/2026 09:25"
+   "atualizado_em": "08/12/2026 09:16"
   },
   {
    "id": "tesouraria",
@@ -37,7 +37,7 @@
    "url": "https://angelojordy-svg.github.io/tesouraria-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "07/12/2026 09:26"
+   "atualizado_em": "08/12/2026 09:18"
   },
   {
    "id": "resumo",
@@ -46,7 +46,7 @@
    "url": "https://angelojordy-svg.github.io/resumo-executivo-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "07/12/2026 09:26"
+   "atualizado_em": "08/12/2026 09:18"
   },
   {
    "id": "emendas",
@@ -55,7 +55,7 @@
    "url": "https://angelojordy-svg.github.io/emendas-parauapebas/",
    "status": "ok",
    "classe": "ok",
-   "atualizado_em": "07/12/2026 09:26"
+   "atualizado_em": "08/12/2026 09:19"
   },
   {
    "id": "ppa_ods",
